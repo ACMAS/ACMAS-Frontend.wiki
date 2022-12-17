@@ -9,5 +9,5 @@ First, we started researching possible solutions for OCR. We tried Keras-OCR, OC
 
 Some early issues we had were simply just getting the right things imported. You want to make sure that you have Tessseract and Poppler to be able to use the Pytesseract library. Now that we have a Docker container this shouldn't be an issue. Another issue we had was finding a way to convert the pdf's to images. Tesseract only accepts files of type ".png",".jpg",".tiff" and a few other obscure file types. So we needed to find a solution to convert the pdf to an image. The first thing we did was use the Pdf2Image python library which allows you to convert a pdf to an image. Since this, there have not been any other notable issues besides the image cropper not being the best.
 
-#Next Steps
+# Next Steps
 One major goal we have for the future is to either find a way to optimize the cropper we are using or develop a new solution. The current cropper doesn't allow users to change the size of the cropping box so it may be difficult to fit the whole question in the box. An alternative to using a cropper would be to devolop some kind of way for the user to highlight the text they want to crop and then crop that specific test.
