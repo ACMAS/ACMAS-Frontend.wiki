@@ -4,8 +4,8 @@ This semester I was able to implement basic user accounts using the Django frame
 
 A few good things to know for future development:
 * Within views.py, in order to restrict a page to only logged in users use the `@login_required` tag above any `def` statement for a page
-* In order to hide elements in HTML based on if a user is logged on
-** `{% if user.is_authenticated %}{% block if %}` your if code here  `{% endblock %} {% else %} {% block else %}` your else code here `{% endblock %} 
+* In order to hide elements in HTML based on if a user is logged on:
+* `{% if user.is_authenticated %}{% block if %}` your if code here  `{% endblock %} {% else %} {% block else %}` your else code here `{% endblock %} 
 
 ## Admin Portal
 
