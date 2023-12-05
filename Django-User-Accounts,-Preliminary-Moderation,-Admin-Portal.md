@@ -12,7 +12,7 @@ The admin portal has also been implemented and merged into main. Database Models
 * Navigate to http://127.0.0.1:8000/admin
 * Log in using the newly created credentials
 
-## Moderation - WIP
+## Moderation - UNFINISHED
 
 I was able to begin, but unfortunately not complete Moderation functionality on the [Moderation_New](https://github.com/ACMAS/ACMAS-Frontend/tree/Moderation_New) branch. This branch has a Moderation Queue, in which all users that are not a member of the group APO (ask Jacob for details), when uploading a file or uploading manually, the question is uploaded into the Admin portal moderation queue, in this, superusers can use the functionality that is implemented to accept or reject questions within the queue. Accepting moves the file into the live questions directory and accessible to all users. Rejecting deletes the file. Unfortunately, there are three major requirements that are still un-implemented for moderation. Currently the moderators user group do not have access to the admin portal, additionally they need the ability to either view questions within the admin portal using the PDF reader or download the file directory (although this is a security risk). Finally, the moderators need to be notified on their ACMAS home page once a file is added into the queue. 
 
